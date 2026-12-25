@@ -1,0 +1,23 @@
+.name{
+    background-color: black;
+    color: red;
+    height: 40px;
+    width: 470px;
+    border-width: 10px;
+    border-color: yellow;
+    border-style: solid;
+    padding-bottom: 30px;
+}
+#tuit{
+    position: relative;
+    top: 20px;
+}
+#na{
+    position: fixed;
+    top:0px;
+    background-color: black;
+}
+#am{
+    background-color: blue;
+    height: 6000px;
+}

@@ -1,0 +1,16 @@
+#container{
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    display: grid;
+    grid-template-rows: repeat(8,1fr);
+    grid-template-columns: repeat(8,1fr);
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.white{
+    background-color: azure;
+}
+.brown{
+    background-color: brown;
+}

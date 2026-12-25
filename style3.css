@@ -1,0 +1,52 @@
+#con{
+    height:400px;
+    width: 400px;
+    background-color: aliceblue;
+    border: 10px solid rgb(247, 247, 163);
+    
+
+}
+body{
+    display:flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+#h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(128, 128, 246);
+}
+#na{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+#pa{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+#but{
+    text-align: center;
+}
+#pass{
+    font-size: 15px;
+    margin-top: 10px;
+}
+#name{
+    font-size: 15px;
+    margin-top: 10px;
+}
+button{
+    font-size: 20px;
+    margin-top: 30px;
+    border-radius: 100%;
+    color: rgb(163, 251, 222);
+
+}

@@ -1,0 +1,25 @@
+#cycle{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    border: 10px solid red;
+    border-radius: 60px;
+    position: absolute;
+    top: 80px;
+    left: 140px;
+
+    
+}
+#rec{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    position: relative;
+    top: 130px;
+    left: 150px;
+    
+}
+#body{
+    background-color: aqua;
+    ;
+}

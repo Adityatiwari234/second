@@ -1,0 +1,13 @@
+h2{
+    color: orange;
+}
+p{
+   background-color: black; 
+   color:aliceblue;
+   /*text-align: center;*/
+   text-align: justify;
+}
+button{
+    color: white;
+    background-color: black;
+}
